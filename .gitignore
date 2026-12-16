@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+instance/
+*.pyc
+android/.build.*/
+sentinel/static/downloads/*.apk

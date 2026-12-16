@@ -1,0 +1,5242 @@
+[
+  {
+    "timestamp": "2026-05-05T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 104
+  },
+  {
+    "timestamp": "2026-05-05T08:00:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 60
+  },
+  {
+    "timestamp": "2026-05-05T08:00:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 142
+  },
+  {
+    "timestamp": "2026-05-05T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 89
+  },
+  {
+    "timestamp": "2026-05-05T08:00:20+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-05T08:00:25+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 200
+  },
+  {
+    "timestamp": "2026-05-05T08:00:30+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 148
+  },
+  {
+    "timestamp": "2026-05-05T08:19:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 35
+  },
+  {
+    "timestamp": "2026-05-05T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 121
+  },
+  {
+    "timestamp": "2026-05-05T08:19:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 120
+  },
+  {
+    "timestamp": "2026-05-05T08:19:15+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 58
+  },
+  {
+    "timestamp": "2026-05-05T08:19:20+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 188
+  },
+  {
+    "timestamp": "2026-05-05T08:19:25+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 220
+  },
+  {
+    "timestamp": "2026-05-05T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 130
+  },
+  {
+    "timestamp": "2026-05-05T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-05T08:38:10+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 126
+  },
+  {
+    "timestamp": "2026-05-05T08:38:15+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-05T08:38:20+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 108
+  },
+  {
+    "timestamp": "2026-05-05T08:57:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 201,
+    "duration_ms": 131
+  },
+  {
+    "timestamp": "2026-05-05T08:57:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 127
+  },
+  {
+    "timestamp": "2026-05-05T09:16:00+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 205
+  },
+  {
+    "timestamp": "2026-05-05T09:16:05+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 208
+  },
+  {
+    "timestamp": "2026-05-05T09:16:10+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 77
+  },
+  {
+    "timestamp": "2026-05-05T09:35:00+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 131
+  },
+  {
+    "timestamp": "2026-05-05T09:35:05+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 197
+  },
+  {
+    "timestamp": "2026-05-05T09:35:10+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 117
+  },
+  {
+    "timestamp": "2026-05-05T09:35:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 42
+  },
+  {
+    "timestamp": "2026-05-05T09:35:20+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 50
+  },
+  {
+    "timestamp": "2026-05-05T09:35:25+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 201,
+    "duration_ms": 179
+  },
+  {
+    "timestamp": "2026-05-05T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 161
+  },
+  {
+    "timestamp": "2026-05-05T09:54:05+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 198
+  },
+  {
+    "timestamp": "2026-05-05T09:54:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 69
+  },
+  {
+    "timestamp": "2026-05-05T09:54:15+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 171
+  },
+  {
+    "timestamp": "2026-05-05T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 143
+  },
+  {
+    "timestamp": "2026-05-05T09:54:25+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 90
+  },
+  {
+    "timestamp": "2026-05-05T09:54:30+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 57
+  },
+  {
+    "timestamp": "2026-05-05T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 74
+  },
+  {
+    "timestamp": "2026-05-05T10:13:05+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 132
+  },
+  {
+    "timestamp": "2026-05-05T10:32:00+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 500,
+    "duration_ms": 169
+  },
+  {
+    "timestamp": "2026-05-05T10:32:05+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 36
+  },
+  {
+    "timestamp": "2026-05-05T10:32:10+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 171
+  },
+  {
+    "timestamp": "2026-05-05T10:32:15+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 121
+  },
+  {
+    "timestamp": "2026-05-05T10:32:20+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 74
+  },
+  {
+    "timestamp": "2026-05-05T10:51:00+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 401,
+    "duration_ms": 218
+  },
+  {
+    "timestamp": "2026-05-05T10:51:05+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 79
+  },
+  {
+    "timestamp": "2026-05-05T10:51:10+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-05T10:51:15+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 163
+  },
+  {
+    "timestamp": "2026-05-05T10:51:20+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 129
+  },
+  {
+    "timestamp": "2026-05-05T11:10:00+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 169
+  },
+  {
+    "timestamp": "2026-05-05T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 159
+  },
+  {
+    "timestamp": "2026-05-05T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 126
+  },
+  {
+    "timestamp": "2026-05-06T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 179
+  },
+  {
+    "timestamp": "2026-05-06T08:00:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-06T08:00:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 404,
+    "duration_ms": 170
+  },
+  {
+    "timestamp": "2026-05-06T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 155
+  },
+  {
+    "timestamp": "2026-05-06T08:19:00+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 189
+  },
+  {
+    "timestamp": "2026-05-06T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 172
+  },
+  {
+    "timestamp": "2026-05-06T08:19:10+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-06T08:19:15+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 166
+  },
+  {
+    "timestamp": "2026-05-06T08:19:20+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 91
+  },
+  {
+    "timestamp": "2026-05-06T08:19:25+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 184
+  },
+  {
+    "timestamp": "2026-05-06T08:38:00+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 35
+  },
+  {
+    "timestamp": "2026-05-06T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 49
+  },
+  {
+    "timestamp": "2026-05-06T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 42
+  },
+  {
+    "timestamp": "2026-05-06T08:38:15+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 94
+  },
+  {
+    "timestamp": "2026-05-06T08:38:20+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 88
+  },
+  {
+    "timestamp": "2026-05-06T08:38:25+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 180
+  },
+  {
+    "timestamp": "2026-05-06T08:57:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 155
+  },
+  {
+    "timestamp": "2026-05-06T08:57:05+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 58
+  },
+  {
+    "timestamp": "2026-05-06T08:57:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 139
+  },
+  {
+    "timestamp": "2026-05-06T08:57:15+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-06T08:57:20+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 220
+  },
+  {
+    "timestamp": "2026-05-06T08:57:25+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 61
+  },
+  {
+    "timestamp": "2026-05-06T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 148
+  },
+  {
+    "timestamp": "2026-05-06T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 105
+  },
+  {
+    "timestamp": "2026-05-06T09:16:10+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 53
+  },
+  {
+    "timestamp": "2026-05-06T09:35:00+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 200
+  },
+  {
+    "timestamp": "2026-05-06T09:35:05+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 57
+  },
+  {
+    "timestamp": "2026-05-06T09:35:10+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-06T09:35:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-06T09:35:20+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 34
+  },
+  {
+    "timestamp": "2026-05-06T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 150
+  },
+  {
+    "timestamp": "2026-05-06T09:54:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 176
+  },
+  {
+    "timestamp": "2026-05-06T09:54:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 109
+  },
+  {
+    "timestamp": "2026-05-06T09:54:15+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 404,
+    "duration_ms": 182
+  },
+  {
+    "timestamp": "2026-05-06T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 114
+  },
+  {
+    "timestamp": "2026-05-06T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 162
+  },
+  {
+    "timestamp": "2026-05-06T10:13:05+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 164
+  },
+  {
+    "timestamp": "2026-05-06T10:32:00+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-06T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 179
+  },
+  {
+    "timestamp": "2026-05-06T10:51:00+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 192
+  },
+  {
+    "timestamp": "2026-05-06T10:51:05+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 183
+  },
+  {
+    "timestamp": "2026-05-06T10:51:10+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 100
+  },
+  {
+    "timestamp": "2026-05-06T11:10:00+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 135
+  },
+  {
+    "timestamp": "2026-05-06T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 110
+  },
+  {
+    "timestamp": "2026-05-06T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 52
+  },
+  {
+    "timestamp": "2026-05-06T11:29:00+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 178
+  },
+  {
+    "timestamp": "2026-05-06T11:29:05+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 88
+  },
+  {
+    "timestamp": "2026-05-06T11:48:00+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 123
+  },
+  {
+    "timestamp": "2026-05-06T11:48:05+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 128
+  },
+  {
+    "timestamp": "2026-05-06T11:48:10+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-06T11:48:15+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 201
+  },
+  {
+    "timestamp": "2026-05-06T11:48:20+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 175
+  },
+  {
+    "timestamp": "2026-05-06T11:48:25+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 60
+  },
+  {
+    "timestamp": "2026-05-06T12:07:00+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 61
+  },
+  {
+    "timestamp": "2026-05-06T12:07:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 106
+  },
+  {
+    "timestamp": "2026-05-06T12:07:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 121
+  },
+  {
+    "timestamp": "2026-05-06T12:26:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 98
+  },
+  {
+    "timestamp": "2026-05-06T12:26:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 142
+  },
+  {
+    "timestamp": "2026-05-06T12:26:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 119
+  },
+  {
+    "timestamp": "2026-05-06T15:00:00+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1239
+  },
+  {
+    "timestamp": "2026-05-06T15:00:03+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 583
+  },
+  {
+    "timestamp": "2026-05-06T15:00:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1102
+  },
+  {
+    "timestamp": "2026-05-06T15:00:09+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 718
+  },
+  {
+    "timestamp": "2026-05-06T15:00:12+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 615
+  },
+  {
+    "timestamp": "2026-05-06T15:00:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1209
+  },
+  {
+    "timestamp": "2026-05-06T15:00:18+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 902
+  },
+  {
+    "timestamp": "2026-05-06T15:00:21+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1014
+  },
+  {
+    "timestamp": "2026-05-06T15:00:24+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1172
+  },
+  {
+    "timestamp": "2026-05-06T15:00:27+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 887
+  },
+  {
+    "timestamp": "2026-05-06T15:00:30+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1024
+  },
+  {
+    "timestamp": "2026-05-06T15:00:33+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 459
+  },
+  {
+    "timestamp": "2026-05-06T15:00:36+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 564
+  },
+  {
+    "timestamp": "2026-05-06T15:00:39+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 527
+  },
+  {
+    "timestamp": "2026-05-06T15:00:42+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1354
+  },
+  {
+    "timestamp": "2026-05-07T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 128
+  },
+  {
+    "timestamp": "2026-05-07T08:00:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 144
+  },
+  {
+    "timestamp": "2026-05-07T08:00:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 127
+  },
+  {
+    "timestamp": "2026-05-07T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 87
+  },
+  {
+    "timestamp": "2026-05-07T08:00:20+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 124
+  },
+  {
+    "timestamp": "2026-05-07T08:00:25+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 138
+  },
+  {
+    "timestamp": "2026-05-07T08:00:30+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 94
+  },
+  {
+    "timestamp": "2026-05-07T08:19:00+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 201,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-07T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 119
+  },
+  {
+    "timestamp": "2026-05-07T08:19:10+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 97
+  },
+  {
+    "timestamp": "2026-05-07T08:38:00+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 61
+  },
+  {
+    "timestamp": "2026-05-07T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-07T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 151
+  },
+  {
+    "timestamp": "2026-05-07T08:38:15+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 92
+  },
+  {
+    "timestamp": "2026-05-07T08:57:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-07T08:57:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-07T08:57:10+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 164
+  },
+  {
+    "timestamp": "2026-05-07T09:16:00+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 41
+  },
+  {
+    "timestamp": "2026-05-07T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 100
+  },
+  {
+    "timestamp": "2026-05-07T09:16:10+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 101
+  },
+  {
+    "timestamp": "2026-05-07T09:16:15+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 145
+  },
+  {
+    "timestamp": "2026-05-07T09:16:20+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 114
+  },
+  {
+    "timestamp": "2026-05-07T09:35:00+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 63
+  },
+  {
+    "timestamp": "2026-05-07T09:35:05+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 82
+  },
+  {
+    "timestamp": "2026-05-07T09:35:10+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 145
+  },
+  {
+    "timestamp": "2026-05-07T09:35:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 171
+  },
+  {
+    "timestamp": "2026-05-07T09:35:20+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-07T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 203
+  },
+  {
+    "timestamp": "2026-05-07T09:54:05+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 110
+  },
+  {
+    "timestamp": "2026-05-07T09:54:10+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 138
+  },
+  {
+    "timestamp": "2026-05-07T09:54:15+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 109
+  },
+  {
+    "timestamp": "2026-05-07T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 141
+  },
+  {
+    "timestamp": "2026-05-07T09:54:25+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-07T09:54:30+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 137
+  },
+  {
+    "timestamp": "2026-05-07T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 87
+  },
+  {
+    "timestamp": "2026-05-07T10:13:05+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 189
+  },
+  {
+    "timestamp": "2026-05-07T10:13:10+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 147
+  },
+  {
+    "timestamp": "2026-05-07T10:13:15+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 77
+  },
+  {
+    "timestamp": "2026-05-07T10:13:20+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 203
+  },
+  {
+    "timestamp": "2026-05-07T10:13:25+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 94
+  },
+  {
+    "timestamp": "2026-05-07T10:32:00+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 84
+  },
+  {
+    "timestamp": "2026-05-07T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 96
+  },
+  {
+    "timestamp": "2026-05-07T10:32:10+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 52
+  },
+  {
+    "timestamp": "2026-05-07T10:32:15+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 195
+  },
+  {
+    "timestamp": "2026-05-07T10:32:20+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 212
+  },
+  {
+    "timestamp": "2026-05-07T10:32:25+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 96
+  },
+  {
+    "timestamp": "2026-05-07T10:32:30+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 35
+  },
+  {
+    "timestamp": "2026-05-07T10:51:00+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 212
+  },
+  {
+    "timestamp": "2026-05-07T10:51:05+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 176
+  },
+  {
+    "timestamp": "2026-05-08T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 152
+  },
+  {
+    "timestamp": "2026-05-08T08:00:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 186
+  },
+  {
+    "timestamp": "2026-05-08T08:00:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 147
+  },
+  {
+    "timestamp": "2026-05-08T08:19:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 174
+  },
+  {
+    "timestamp": "2026-05-08T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 155
+  },
+  {
+    "timestamp": "2026-05-08T08:19:10+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 97
+  },
+  {
+    "timestamp": "2026-05-08T08:19:15+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 167
+  },
+  {
+    "timestamp": "2026-05-08T08:19:20+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 104
+  },
+  {
+    "timestamp": "2026-05-08T08:19:25+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 107
+  },
+  {
+    "timestamp": "2026-05-08T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 172
+  },
+  {
+    "timestamp": "2026-05-08T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-08T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 214
+  },
+  {
+    "timestamp": "2026-05-08T08:57:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 118
+  },
+  {
+    "timestamp": "2026-05-08T08:57:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 49
+  },
+  {
+    "timestamp": "2026-05-08T08:57:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 133
+  },
+  {
+    "timestamp": "2026-05-08T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 181
+  },
+  {
+    "timestamp": "2026-05-08T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 124
+  },
+  {
+    "timestamp": "2026-05-08T09:16:10+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 141
+  },
+  {
+    "timestamp": "2026-05-08T09:16:15+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-08T09:16:20+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-08T09:16:25+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-08T09:35:00+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 207
+  },
+  {
+    "timestamp": "2026-05-08T09:35:05+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 153
+  },
+  {
+    "timestamp": "2026-05-08T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 134
+  },
+  {
+    "timestamp": "2026-05-08T09:54:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-08T09:54:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 68
+  },
+  {
+    "timestamp": "2026-05-08T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 131
+  },
+  {
+    "timestamp": "2026-05-08T10:13:05+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 117
+  },
+  {
+    "timestamp": "2026-05-08T10:13:10+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 131
+  },
+  {
+    "timestamp": "2026-05-08T10:13:15+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 141
+  },
+  {
+    "timestamp": "2026-05-08T10:13:20+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-08T10:32:00+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 123
+  },
+  {
+    "timestamp": "2026-05-08T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 200
+  },
+  {
+    "timestamp": "2026-05-08T10:51:00+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 401,
+    "duration_ms": 85
+  },
+  {
+    "timestamp": "2026-05-08T10:51:05+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 95
+  },
+  {
+    "timestamp": "2026-05-08T11:10:00+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 178
+  },
+  {
+    "timestamp": "2026-05-08T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 99
+  },
+  {
+    "timestamp": "2026-05-08T11:10:10+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 189
+  },
+  {
+    "timestamp": "2026-05-08T11:29:00+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 75
+  },
+  {
+    "timestamp": "2026-05-08T11:29:05+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-08T11:29:10+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 130
+  },
+  {
+    "timestamp": "2026-05-08T11:29:15+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 84
+  },
+  {
+    "timestamp": "2026-05-08T11:29:20+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-08T11:29:25+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 111
+  },
+  {
+    "timestamp": "2026-05-08T11:29:30+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 178
+  },
+  {
+    "timestamp": "2026-05-08T11:48:00+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 203
+  },
+  {
+    "timestamp": "2026-05-08T11:48:05+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 199
+  },
+  {
+    "timestamp": "2026-05-08T12:07:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 159
+  },
+  {
+    "timestamp": "2026-05-08T12:07:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 126
+  },
+  {
+    "timestamp": "2026-05-08T12:07:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 145
+  },
+  {
+    "timestamp": "2026-05-08T12:07:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 200
+  },
+  {
+    "timestamp": "2026-05-08T12:26:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 171
+  },
+  {
+    "timestamp": "2026-05-08T12:26:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 185
+  },
+  {
+    "timestamp": "2026-05-08T12:26:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 96
+  },
+  {
+    "timestamp": "2026-05-08T12:26:15+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 149
+  },
+  {
+    "timestamp": "2026-05-08T12:45:00+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 205
+  },
+  {
+    "timestamp": "2026-05-08T12:45:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 160
+  },
+  {
+    "timestamp": "2026-05-08T12:45:10+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 88
+  },
+  {
+    "timestamp": "2026-05-08T13:04:00+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 186
+  },
+  {
+    "timestamp": "2026-05-08T13:04:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 166
+  },
+  {
+    "timestamp": "2026-05-08T13:04:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 218
+  },
+  {
+    "timestamp": "2026-05-08T13:04:15+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 95
+  },
+  {
+    "timestamp": "2026-05-08T15:00:00+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1157
+  },
+  {
+    "timestamp": "2026-05-08T15:00:03+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 937
+  },
+  {
+    "timestamp": "2026-05-08T15:00:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1111
+  },
+  {
+    "timestamp": "2026-05-08T15:00:09+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1178
+  },
+  {
+    "timestamp": "2026-05-08T15:00:12+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 952
+  },
+  {
+    "timestamp": "2026-05-08T15:00:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 908
+  },
+  {
+    "timestamp": "2026-05-08T15:00:18+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1261
+  },
+  {
+    "timestamp": "2026-05-08T15:00:21+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 467
+  },
+  {
+    "timestamp": "2026-05-08T15:00:24+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 545
+  },
+  {
+    "timestamp": "2026-05-08T15:00:27+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 751
+  },
+  {
+    "timestamp": "2026-05-08T15:00:30+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 676
+  },
+  {
+    "timestamp": "2026-05-08T15:00:33+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 864
+  },
+  {
+    "timestamp": "2026-05-08T15:00:36+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1158
+  },
+  {
+    "timestamp": "2026-05-08T15:00:39+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 699
+  },
+  {
+    "timestamp": "2026-05-08T15:00:42+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 763
+  },
+  {
+    "timestamp": "2026-05-08T15:00:45+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1129
+  },
+  {
+    "timestamp": "2026-05-08T15:00:48+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1045
+  },
+  {
+    "timestamp": "2026-05-08T15:00:51+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 827
+  },
+  {
+    "timestamp": "2026-05-08T15:00:54+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 934
+  },
+  {
+    "timestamp": "2026-05-08T15:00:57+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1016
+  },
+  {
+    "timestamp": "2026-05-08T15:01:00+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 993
+  },
+  {
+    "timestamp": "2026-05-09T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 174
+  },
+  {
+    "timestamp": "2026-05-09T08:00:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 150
+  },
+  {
+    "timestamp": "2026-05-09T08:00:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-09T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 114
+  },
+  {
+    "timestamp": "2026-05-09T08:19:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 210
+  },
+  {
+    "timestamp": "2026-05-09T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 157
+  },
+  {
+    "timestamp": "2026-05-09T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 168
+  },
+  {
+    "timestamp": "2026-05-09T08:38:05+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 59
+  },
+  {
+    "timestamp": "2026-05-09T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 126
+  },
+  {
+    "timestamp": "2026-05-09T08:38:15+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 215
+  },
+  {
+    "timestamp": "2026-05-09T08:57:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-09T08:57:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 66
+  },
+  {
+    "timestamp": "2026-05-09T08:57:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 37
+  },
+  {
+    "timestamp": "2026-05-09T08:57:15+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 156
+  },
+  {
+    "timestamp": "2026-05-09T08:57:20+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-09T08:57:25+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 156
+  },
+  {
+    "timestamp": "2026-05-09T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 52
+  },
+  {
+    "timestamp": "2026-05-09T09:16:05+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-09T09:35:00+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 111
+  },
+  {
+    "timestamp": "2026-05-09T09:35:05+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 500,
+    "duration_ms": 64
+  },
+  {
+    "timestamp": "2026-05-09T09:35:10+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 189
+  },
+  {
+    "timestamp": "2026-05-09T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 167
+  },
+  {
+    "timestamp": "2026-05-09T09:54:05+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 147
+  },
+  {
+    "timestamp": "2026-05-09T09:54:10+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 143
+  },
+  {
+    "timestamp": "2026-05-09T09:54:15+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 49
+  },
+  {
+    "timestamp": "2026-05-09T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 59
+  },
+  {
+    "timestamp": "2026-05-09T09:54:25+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 101
+  },
+  {
+    "timestamp": "2026-05-09T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-09T10:13:05+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 34
+  },
+  {
+    "timestamp": "2026-05-09T10:13:10+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 186
+  },
+  {
+    "timestamp": "2026-05-09T10:13:15+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-09T10:13:20+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 213
+  },
+  {
+    "timestamp": "2026-05-09T10:13:25+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-09T10:13:30+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-09T10:32:00+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-09T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 102
+  },
+  {
+    "timestamp": "2026-05-09T10:32:10+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 76
+  },
+  {
+    "timestamp": "2026-05-09T10:32:15+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 179
+  },
+  {
+    "timestamp": "2026-05-09T10:32:20+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 153
+  },
+  {
+    "timestamp": "2026-05-09T10:32:25+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-09T10:51:00+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 54
+  },
+  {
+    "timestamp": "2026-05-09T10:51:05+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 144
+  },
+  {
+    "timestamp": "2026-05-09T10:51:10+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-09T10:51:15+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 206
+  },
+  {
+    "timestamp": "2026-05-09T10:51:20+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 39
+  },
+  {
+    "timestamp": "2026-05-09T10:51:25+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-09T11:10:00+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 105
+  },
+  {
+    "timestamp": "2026-05-09T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 500,
+    "duration_ms": 145
+  },
+  {
+    "timestamp": "2026-05-09T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-09T11:10:15+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 116
+  },
+  {
+    "timestamp": "2026-05-09T11:10:20+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 118
+  },
+  {
+    "timestamp": "2026-05-09T11:29:00+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-09T11:29:05+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 56
+  },
+  {
+    "timestamp": "2026-05-09T11:29:10+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 63
+  },
+  {
+    "timestamp": "2026-05-09T11:29:15+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 34
+  },
+  {
+    "timestamp": "2026-05-09T11:29:20+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-09T11:48:00+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 161
+  },
+  {
+    "timestamp": "2026-05-09T11:48:05+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 86
+  },
+  {
+    "timestamp": "2026-05-09T11:48:10+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 107
+  },
+  {
+    "timestamp": "2026-05-09T12:07:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 195
+  },
+  {
+    "timestamp": "2026-05-09T12:07:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 215
+  },
+  {
+    "timestamp": "2026-05-09T12:07:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 37
+  },
+  {
+    "timestamp": "2026-05-09T12:07:15+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 91
+  },
+  {
+    "timestamp": "2026-05-09T12:07:20+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 64
+  },
+  {
+    "timestamp": "2026-05-10T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 217
+  },
+  {
+    "timestamp": "2026-05-10T08:00:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-10T08:00:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-10T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 71
+  },
+  {
+    "timestamp": "2026-05-10T08:00:20+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 187
+  },
+  {
+    "timestamp": "2026-05-10T08:00:25+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 68
+  },
+  {
+    "timestamp": "2026-05-10T08:00:30+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 140
+  },
+  {
+    "timestamp": "2026-05-10T08:19:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 34
+  },
+  {
+    "timestamp": "2026-05-10T08:19:05+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 184
+  },
+  {
+    "timestamp": "2026-05-10T08:19:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 500,
+    "duration_ms": 159
+  },
+  {
+    "timestamp": "2026-05-10T08:19:15+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 157
+  },
+  {
+    "timestamp": "2026-05-10T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-10T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 116
+  },
+  {
+    "timestamp": "2026-05-10T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 404,
+    "duration_ms": 95
+  },
+  {
+    "timestamp": "2026-05-10T08:38:15+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 139
+  },
+  {
+    "timestamp": "2026-05-10T08:57:00+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 214
+  },
+  {
+    "timestamp": "2026-05-10T08:57:05+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 203
+  },
+  {
+    "timestamp": "2026-05-10T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 43
+  },
+  {
+    "timestamp": "2026-05-10T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 185
+  },
+  {
+    "timestamp": "2026-05-10T09:16:10+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 146
+  },
+  {
+    "timestamp": "2026-05-10T09:16:15+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 150
+  },
+  {
+    "timestamp": "2026-05-10T09:16:20+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 138
+  },
+  {
+    "timestamp": "2026-05-10T09:16:25+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 101
+  },
+  {
+    "timestamp": "2026-05-10T09:16:30+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 135
+  },
+  {
+    "timestamp": "2026-05-10T09:35:00+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 206
+  },
+  {
+    "timestamp": "2026-05-10T09:35:05+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 115
+  },
+  {
+    "timestamp": "2026-05-10T09:35:10+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 43
+  },
+  {
+    "timestamp": "2026-05-10T09:35:15+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 195
+  },
+  {
+    "timestamp": "2026-05-10T09:35:20+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 57
+  },
+  {
+    "timestamp": "2026-05-10T09:35:25+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 196
+  },
+  {
+    "timestamp": "2026-05-10T09:35:30+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 211
+  },
+  {
+    "timestamp": "2026-05-10T09:54:00+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 48
+  },
+  {
+    "timestamp": "2026-05-10T09:54:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 144
+  },
+  {
+    "timestamp": "2026-05-10T09:54:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 139
+  },
+  {
+    "timestamp": "2026-05-10T09:54:15+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 80
+  },
+  {
+    "timestamp": "2026-05-10T10:13:00+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 131
+  },
+  {
+    "timestamp": "2026-05-10T10:13:05+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 161
+  },
+  {
+    "timestamp": "2026-05-10T10:13:10+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 152
+  },
+  {
+    "timestamp": "2026-05-10T10:32:00+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 204
+  },
+  {
+    "timestamp": "2026-05-10T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 153
+  },
+  {
+    "timestamp": "2026-05-10T10:32:10+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 74
+  },
+  {
+    "timestamp": "2026-05-10T10:32:15+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 122
+  },
+  {
+    "timestamp": "2026-05-10T10:32:20+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 142
+  },
+  {
+    "timestamp": "2026-05-10T10:32:25+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 111
+  },
+  {
+    "timestamp": "2026-05-10T10:32:30+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 500,
+    "duration_ms": 157
+  },
+  {
+    "timestamp": "2026-05-10T10:51:00+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 125
+  },
+  {
+    "timestamp": "2026-05-10T10:51:05+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 213
+  },
+  {
+    "timestamp": "2026-05-10T11:10:00+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 404,
+    "duration_ms": 202
+  },
+  {
+    "timestamp": "2026-05-10T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 178
+  },
+  {
+    "timestamp": "2026-05-10T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 161
+  },
+  {
+    "timestamp": "2026-05-10T11:10:15+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 92
+  },
+  {
+    "timestamp": "2026-05-10T11:29:00+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 82
+  },
+  {
+    "timestamp": "2026-05-10T11:29:05+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 218
+  },
+  {
+    "timestamp": "2026-05-10T11:29:10+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-10T11:29:15+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 146
+  },
+  {
+    "timestamp": "2026-05-10T11:29:20+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 67
+  },
+  {
+    "timestamp": "2026-05-10T11:29:25+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 201,
+    "duration_ms": 117
+  },
+  {
+    "timestamp": "2026-05-10T11:48:00+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 67
+  },
+  {
+    "timestamp": "2026-05-10T11:48:05+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 127
+  },
+  {
+    "timestamp": "2026-05-10T11:48:10+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-10T11:48:15+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 157
+  },
+  {
+    "timestamp": "2026-05-10T11:48:20+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 120
+  },
+  {
+    "timestamp": "2026-05-10T11:48:25+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 53
+  },
+  {
+    "timestamp": "2026-05-10T11:48:30+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 91
+  },
+  {
+    "timestamp": "2026-05-10T12:07:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 176
+  },
+  {
+    "timestamp": "2026-05-10T12:07:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 135
+  },
+  {
+    "timestamp": "2026-05-10T12:07:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 65
+  },
+  {
+    "timestamp": "2026-05-10T12:07:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 206
+  },
+  {
+    "timestamp": "2026-05-10T12:07:20+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 197
+  },
+  {
+    "timestamp": "2026-05-10T12:07:25+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-10T12:07:30+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 177
+  },
+  {
+    "timestamp": "2026-05-10T12:26:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 50
+  },
+  {
+    "timestamp": "2026-05-10T12:26:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 111
+  },
+  {
+    "timestamp": "2026-05-10T12:26:10+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 45
+  },
+  {
+    "timestamp": "2026-05-10T12:26:15+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 160
+  },
+  {
+    "timestamp": "2026-05-10T12:45:00+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 171
+  },
+  {
+    "timestamp": "2026-05-10T12:45:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 128
+  },
+  {
+    "timestamp": "2026-05-10T13:04:00+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 220
+  },
+  {
+    "timestamp": "2026-05-10T13:04:05+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 201,
+    "duration_ms": 201
+  },
+  {
+    "timestamp": "2026-05-10T13:04:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 191
+  },
+  {
+    "timestamp": "2026-05-10T13:04:15+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 105
+  },
+  {
+    "timestamp": "2026-05-10T13:04:20+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 89
+  },
+  {
+    "timestamp": "2026-05-10T13:04:25+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 94
+  },
+  {
+    "timestamp": "2026-05-10T13:04:30+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 209
+  },
+  {
+    "timestamp": "2026-05-10T13:23:00+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 199
+  },
+  {
+    "timestamp": "2026-05-10T13:23:05+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 104
+  },
+  {
+    "timestamp": "2026-05-10T13:23:10+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 404,
+    "duration_ms": 150
+  },
+  {
+    "timestamp": "2026-05-10T13:23:15+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 198
+  },
+  {
+    "timestamp": "2026-05-10T13:42:00+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 46
+  },
+  {
+    "timestamp": "2026-05-10T13:42:05+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 66
+  },
+  {
+    "timestamp": "2026-05-10T13:42:10+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 175
+  },
+  {
+    "timestamp": "2026-05-10T13:42:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 93
+  },
+  {
+    "timestamp": "2026-05-10T13:42:20+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 186
+  },
+  {
+    "timestamp": "2026-05-10T13:42:25+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 71
+  },
+  {
+    "timestamp": "2026-05-10T13:42:30+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-10T15:00:00+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 562
+  },
+  {
+    "timestamp": "2026-05-10T15:00:03+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1126
+  },
+  {
+    "timestamp": "2026-05-10T15:00:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1337
+  },
+  {
+    "timestamp": "2026-05-10T15:00:09+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 476
+  },
+  {
+    "timestamp": "2026-05-10T15:00:12+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 584
+  },
+  {
+    "timestamp": "2026-05-10T15:00:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 465
+  },
+  {
+    "timestamp": "2026-05-10T15:00:18+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 816
+  },
+  {
+    "timestamp": "2026-05-10T15:00:21+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1258
+  },
+  {
+    "timestamp": "2026-05-10T15:00:24+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1257
+  },
+  {
+    "timestamp": "2026-05-10T15:00:27+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 693
+  },
+  {
+    "timestamp": "2026-05-10T15:00:30+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1052
+  },
+  {
+    "timestamp": "2026-05-10T15:00:33+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 781
+  },
+  {
+    "timestamp": "2026-05-10T15:00:36+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 466
+  },
+  {
+    "timestamp": "2026-05-10T15:00:39+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 628
+  },
+  {
+    "timestamp": "2026-05-10T15:00:42+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 721
+  },
+  {
+    "timestamp": "2026-05-10T15:00:45+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 503
+  },
+  {
+    "timestamp": "2026-05-10T15:00:48+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 579
+  },
+  {
+    "timestamp": "2026-05-10T15:00:51+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1209
+  },
+  {
+    "timestamp": "2026-05-10T15:00:54+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 881
+  },
+  {
+    "timestamp": "2026-05-10T15:00:57+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 988
+  },
+  {
+    "timestamp": "2026-05-10T15:01:00+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 566
+  },
+  {
+    "timestamp": "2026-05-10T15:01:03+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1213
+  },
+  {
+    "timestamp": "2026-05-10T15:01:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 515
+  },
+  {
+    "timestamp": "2026-05-10T15:01:09+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 937
+  },
+  {
+    "timestamp": "2026-05-10T15:01:12+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 909
+  },
+  {
+    "timestamp": "2026-05-10T15:01:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1246
+  },
+  {
+    "timestamp": "2026-05-10T15:01:18+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 820
+  },
+  {
+    "timestamp": "2026-05-11T08:00:00+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 162
+  },
+  {
+    "timestamp": "2026-05-11T08:00:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 401,
+    "duration_ms": 45
+  },
+  {
+    "timestamp": "2026-05-11T08:00:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 198
+  },
+  {
+    "timestamp": "2026-05-11T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 156
+  },
+  {
+    "timestamp": "2026-05-11T08:00:20+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 61
+  },
+  {
+    "timestamp": "2026-05-11T08:00:25+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 147
+  },
+  {
+    "timestamp": "2026-05-11T08:19:00+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 71
+  },
+  {
+    "timestamp": "2026-05-11T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 193
+  },
+  {
+    "timestamp": "2026-05-11T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 117
+  },
+  {
+    "timestamp": "2026-05-11T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 500,
+    "duration_ms": 169
+  },
+  {
+    "timestamp": "2026-05-11T08:38:10+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 188
+  },
+  {
+    "timestamp": "2026-05-11T08:38:15+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 213
+  },
+  {
+    "timestamp": "2026-05-11T08:38:20+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 200
+  },
+  {
+    "timestamp": "2026-05-11T08:38:25+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 89
+  },
+  {
+    "timestamp": "2026-05-11T08:38:30+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 92
+  },
+  {
+    "timestamp": "2026-05-11T08:57:00+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-11T08:57:05+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 114
+  },
+  {
+    "timestamp": "2026-05-11T08:57:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 99
+  },
+  {
+    "timestamp": "2026-05-11T08:57:15+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 209
+  },
+  {
+    "timestamp": "2026-05-11T08:57:20+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 55
+  },
+  {
+    "timestamp": "2026-05-11T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 129
+  },
+  {
+    "timestamp": "2026-05-11T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 184
+  },
+  {
+    "timestamp": "2026-05-11T09:35:00+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 65
+  },
+  {
+    "timestamp": "2026-05-11T09:35:05+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 204
+  },
+  {
+    "timestamp": "2026-05-11T09:35:10+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 218
+  },
+  {
+    "timestamp": "2026-05-11T09:35:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 404,
+    "duration_ms": 187
+  },
+  {
+    "timestamp": "2026-05-11T09:35:20+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 181
+  },
+  {
+    "timestamp": "2026-05-11T09:35:25+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 202
+  },
+  {
+    "timestamp": "2026-05-11T09:54:00+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 123
+  },
+  {
+    "timestamp": "2026-05-11T09:54:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 105
+  },
+  {
+    "timestamp": "2026-05-11T09:54:10+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 143
+  },
+  {
+    "timestamp": "2026-05-11T09:54:15+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 193
+  },
+  {
+    "timestamp": "2026-05-11T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 176
+  },
+  {
+    "timestamp": "2026-05-11T10:13:00+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 211
+  },
+  {
+    "timestamp": "2026-05-11T10:13:05+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-11T10:32:00+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 123
+  },
+  {
+    "timestamp": "2026-05-11T10:32:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 70
+  },
+  {
+    "timestamp": "2026-05-11T10:32:10+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-11T10:32:15+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 41
+  },
+  {
+    "timestamp": "2026-05-11T10:32:20+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 89
+  },
+  {
+    "timestamp": "2026-05-11T10:32:25+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 121
+  },
+  {
+    "timestamp": "2026-05-11T10:32:30+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 218
+  },
+  {
+    "timestamp": "2026-05-11T10:51:00+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 47
+  },
+  {
+    "timestamp": "2026-05-11T10:51:05+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 192
+  },
+  {
+    "timestamp": "2026-05-11T10:51:10+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-11T10:51:15+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-11T11:10:00+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 89
+  },
+  {
+    "timestamp": "2026-05-11T11:10:05+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 144
+  },
+  {
+    "timestamp": "2026-05-11T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 207
+  },
+  {
+    "timestamp": "2026-05-11T11:10:15+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 204
+  },
+  {
+    "timestamp": "2026-05-11T11:10:20+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 135
+  },
+  {
+    "timestamp": "2026-05-11T11:10:25+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 86
+  },
+  {
+    "timestamp": "2026-05-11T11:29:00+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 99
+  },
+  {
+    "timestamp": "2026-05-11T11:29:05+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 35
+  },
+  {
+    "timestamp": "2026-05-11T11:29:10+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-11T11:29:15+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 214
+  },
+  {
+    "timestamp": "2026-05-11T11:48:00+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 205
+  },
+  {
+    "timestamp": "2026-05-11T11:48:05+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 44
+  },
+  {
+    "timestamp": "2026-05-11T11:48:10+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 53
+  },
+  {
+    "timestamp": "2026-05-11T12:07:00+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 137
+  },
+  {
+    "timestamp": "2026-05-11T12:07:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 137
+  },
+  {
+    "timestamp": "2026-05-11T12:07:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 404,
+    "duration_ms": 77
+  },
+  {
+    "timestamp": "2026-05-11T12:07:15+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 210
+  },
+  {
+    "timestamp": "2026-05-11T12:26:00+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 61
+  },
+  {
+    "timestamp": "2026-05-11T12:26:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 136
+  },
+  {
+    "timestamp": "2026-05-11T12:26:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 113
+  },
+  {
+    "timestamp": "2026-05-11T12:26:15+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 77
+  },
+  {
+    "timestamp": "2026-05-11T12:45:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 169
+  },
+  {
+    "timestamp": "2026-05-11T12:45:05+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 123
+  },
+  {
+    "timestamp": "2026-05-12T08:00:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 71
+  },
+  {
+    "timestamp": "2026-05-12T08:00:05+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 188
+  },
+  {
+    "timestamp": "2026-05-12T08:00:10+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 201
+  },
+  {
+    "timestamp": "2026-05-12T08:00:15+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-12T08:19:00+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 182
+  },
+  {
+    "timestamp": "2026-05-12T08:19:05+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 178
+  },
+  {
+    "timestamp": "2026-05-12T08:19:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 194
+  },
+  {
+    "timestamp": "2026-05-12T08:19:15+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-12T08:19:20+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 111
+  },
+  {
+    "timestamp": "2026-05-12T08:38:00+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 163
+  },
+  {
+    "timestamp": "2026-05-12T08:38:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 149
+  },
+  {
+    "timestamp": "2026-05-12T08:38:10+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 107
+  },
+  {
+    "timestamp": "2026-05-12T08:38:15+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 57
+  },
+  {
+    "timestamp": "2026-05-12T08:57:00+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 152
+  },
+  {
+    "timestamp": "2026-05-12T08:57:05+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 44
+  },
+  {
+    "timestamp": "2026-05-12T08:57:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 180
+  },
+  {
+    "timestamp": "2026-05-12T08:57:15+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 155
+  },
+  {
+    "timestamp": "2026-05-12T08:57:20+00:00",
+    "client": "client-04",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 49
+  },
+  {
+    "timestamp": "2026-05-12T08:57:25+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 121
+  },
+  {
+    "timestamp": "2026-05-12T09:16:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 78
+  },
+  {
+    "timestamp": "2026-05-12T09:16:05+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 146
+  },
+  {
+    "timestamp": "2026-05-12T09:16:10+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 190
+  },
+  {
+    "timestamp": "2026-05-12T09:16:15+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 106
+  },
+  {
+    "timestamp": "2026-05-12T09:16:20+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 120
+  },
+  {
+    "timestamp": "2026-05-12T09:16:25+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 195
+  },
+  {
+    "timestamp": "2026-05-12T09:16:30+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 58
+  },
+  {
+    "timestamp": "2026-05-12T09:35:00+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 219
+  },
+  {
+    "timestamp": "2026-05-12T09:35:05+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 201,
+    "duration_ms": 119
+  },
+  {
+    "timestamp": "2026-05-12T09:35:10+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 70
+  },
+  {
+    "timestamp": "2026-05-12T09:35:15+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 201
+  },
+  {
+    "timestamp": "2026-05-12T09:35:20+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 215
+  },
+  {
+    "timestamp": "2026-05-12T09:35:25+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 130
+  },
+  {
+    "timestamp": "2026-05-12T09:54:00+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 205
+  },
+  {
+    "timestamp": "2026-05-12T09:54:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 205
+  },
+  {
+    "timestamp": "2026-05-12T09:54:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 38
+  },
+  {
+    "timestamp": "2026-05-12T09:54:15+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 88
+  },
+  {
+    "timestamp": "2026-05-12T09:54:20+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 401,
+    "duration_ms": 158
+  },
+  {
+    "timestamp": "2026-05-12T09:54:25+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 69
+  },
+  {
+    "timestamp": "2026-05-12T09:54:30+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 59
+  },
+  {
+    "timestamp": "2026-05-12T10:13:00+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 168
+  },
+  {
+    "timestamp": "2026-05-12T10:13:05+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 192
+  },
+  {
+    "timestamp": "2026-05-12T10:13:10+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 73
+  },
+  {
+    "timestamp": "2026-05-12T10:13:15+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 211
+  },
+  {
+    "timestamp": "2026-05-12T10:13:20+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 76
+  },
+  {
+    "timestamp": "2026-05-12T10:13:25+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 127
+  },
+  {
+    "timestamp": "2026-05-12T10:32:00+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 404,
+    "duration_ms": 190
+  },
+  {
+    "timestamp": "2026-05-12T10:32:05+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 148
+  },
+  {
+    "timestamp": "2026-05-12T10:32:10+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 113
+  },
+  {
+    "timestamp": "2026-05-12T10:32:15+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 83
+  },
+  {
+    "timestamp": "2026-05-12T10:32:20+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 180
+  },
+  {
+    "timestamp": "2026-05-12T10:32:25+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 106
+  },
+  {
+    "timestamp": "2026-05-12T10:32:30+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 141
+  },
+  {
+    "timestamp": "2026-05-12T10:51:00+00:00",
+    "client": "client-10",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 69
+  },
+  {
+    "timestamp": "2026-05-12T10:51:05+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 157
+  },
+  {
+    "timestamp": "2026-05-12T10:51:10+00:00",
+    "client": "client-10",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 60
+  },
+  {
+    "timestamp": "2026-05-12T11:10:00+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 106
+  },
+  {
+    "timestamp": "2026-05-12T11:10:05+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 103
+  },
+  {
+    "timestamp": "2026-05-12T11:10:10+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 71
+  },
+  {
+    "timestamp": "2026-05-12T11:10:15+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 90
+  },
+  {
+    "timestamp": "2026-05-12T11:10:20+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 40
+  },
+  {
+    "timestamp": "2026-05-12T11:10:25+00:00",
+    "client": "client-11",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 162
+  },
+  {
+    "timestamp": "2026-05-12T11:10:30+00:00",
+    "client": "client-11",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 54
+  },
+  {
+    "timestamp": "2026-05-12T11:29:00+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 59
+  },
+  {
+    "timestamp": "2026-05-12T11:29:05+00:00",
+    "client": "client-12",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 69
+  },
+  {
+    "timestamp": "2026-05-12T11:29:10+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-12T11:29:15+00:00",
+    "client": "client-12",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-12T11:48:00+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 54
+  },
+  {
+    "timestamp": "2026-05-12T11:48:05+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 72
+  },
+  {
+    "timestamp": "2026-05-12T11:48:10+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 189
+  },
+  {
+    "timestamp": "2026-05-12T11:48:15+00:00",
+    "client": "client-13",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 107
+  },
+  {
+    "timestamp": "2026-05-12T11:48:20+00:00",
+    "client": "client-13",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 46
+  },
+  {
+    "timestamp": "2026-05-12T12:07:00+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 193
+  },
+  {
+    "timestamp": "2026-05-12T12:07:05+00:00",
+    "client": "client-01",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 161
+  },
+  {
+    "timestamp": "2026-05-12T12:07:10+00:00",
+    "client": "client-01",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 195
+  },
+  {
+    "timestamp": "2026-05-12T12:26:00+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 70
+  },
+  {
+    "timestamp": "2026-05-12T12:26:05+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 191
+  },
+  {
+    "timestamp": "2026-05-12T12:26:10+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 140
+  },
+  {
+    "timestamp": "2026-05-12T12:26:15+00:00",
+    "client": "client-02",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 55
+  },
+  {
+    "timestamp": "2026-05-12T12:26:20+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 404,
+    "duration_ms": 51
+  },
+  {
+    "timestamp": "2026-05-12T12:26:25+00:00",
+    "client": "client-02",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 163
+  },
+  {
+    "timestamp": "2026-05-12T12:45:00+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 154
+  },
+  {
+    "timestamp": "2026-05-12T12:45:05+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 129
+  },
+  {
+    "timestamp": "2026-05-12T12:45:10+00:00",
+    "client": "client-03",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 125
+  },
+  {
+    "timestamp": "2026-05-12T12:45:15+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 202
+  },
+  {
+    "timestamp": "2026-05-12T12:45:20+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 119
+  },
+  {
+    "timestamp": "2026-05-12T12:45:25+00:00",
+    "client": "client-03",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-12T13:04:00+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 209
+  },
+  {
+    "timestamp": "2026-05-12T13:04:05+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 404,
+    "duration_ms": 156
+  },
+  {
+    "timestamp": "2026-05-12T13:04:10+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 50
+  },
+  {
+    "timestamp": "2026-05-12T13:04:15+00:00",
+    "client": "client-04",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 85
+  },
+  {
+    "timestamp": "2026-05-12T13:23:00+00:00",
+    "client": "client-05",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 201,
+    "duration_ms": 114
+  },
+  {
+    "timestamp": "2026-05-12T13:23:05+00:00",
+    "client": "client-05",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 173
+  },
+  {
+    "timestamp": "2026-05-12T13:42:00+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 199
+  },
+  {
+    "timestamp": "2026-05-12T13:42:05+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 46
+  },
+  {
+    "timestamp": "2026-05-12T13:42:10+00:00",
+    "client": "client-06",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 128
+  },
+  {
+    "timestamp": "2026-05-12T13:42:15+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 201,
+    "duration_ms": 146
+  },
+  {
+    "timestamp": "2026-05-12T13:42:20+00:00",
+    "client": "client-06",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 81
+  },
+  {
+    "timestamp": "2026-05-12T14:01:00+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 166
+  },
+  {
+    "timestamp": "2026-05-12T14:01:05+00:00",
+    "client": "client-07",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 220
+  },
+  {
+    "timestamp": "2026-05-12T14:01:10+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 188
+  },
+  {
+    "timestamp": "2026-05-12T14:01:15+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 200,
+    "duration_ms": 116
+  },
+  {
+    "timestamp": "2026-05-12T14:01:20+00:00",
+    "client": "client-07",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 203
+  },
+  {
+    "timestamp": "2026-05-12T14:20:00+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 217
+  },
+  {
+    "timestamp": "2026-05-12T14:20:05+00:00",
+    "client": "client-08",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 147
+  },
+  {
+    "timestamp": "2026-05-12T14:20:10+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 220
+  },
+  {
+    "timestamp": "2026-05-12T14:20:15+00:00",
+    "client": "client-08",
+    "method": "POST",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 145
+  },
+  {
+    "timestamp": "2026-05-12T14:39:00+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/catalog",
+    "status": 200,
+    "duration_ms": 197
+  },
+  {
+    "timestamp": "2026-05-12T14:39:05+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 200,
+    "duration_ms": 207
+  },
+  {
+    "timestamp": "2026-05-12T14:39:10+00:00",
+    "client": "client-09",
+    "method": "GET",
+    "path": "/api/profile",
+    "status": 401,
+    "duration_ms": 70
+  },
+  {
+    "timestamp": "2026-05-12T14:39:15+00:00",
+    "client": "client-09",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 200,
+    "duration_ms": 146
+  },
+  {
+    "timestamp": "2026-05-12T15:00:00+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 485
+  },
+  {
+    "timestamp": "2026-05-12T15:00:03+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 579
+  },
+  {
+    "timestamp": "2026-05-12T15:00:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 518
+  },
+  {
+    "timestamp": "2026-05-12T15:00:09+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 691
+  },
+  {
+    "timestamp": "2026-05-12T15:00:12+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1247
+  },
+  {
+    "timestamp": "2026-05-12T15:00:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1110
+  },
+  {
+    "timestamp": "2026-05-12T15:00:18+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 825
+  },
+  {
+    "timestamp": "2026-05-12T15:00:21+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 820
+  },
+  {
+    "timestamp": "2026-05-12T15:00:24+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 842
+  },
+  {
+    "timestamp": "2026-05-12T15:00:27+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1030
+  },
+  {
+    "timestamp": "2026-05-12T15:00:30+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 483
+  },
+  {
+    "timestamp": "2026-05-12T15:00:33+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1069
+  },
+  {
+    "timestamp": "2026-05-12T15:00:36+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 607
+  },
+  {
+    "timestamp": "2026-05-12T15:00:39+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1145
+  },
+  {
+    "timestamp": "2026-05-12T15:00:42+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 910
+  },
+  {
+    "timestamp": "2026-05-12T15:00:45+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 829
+  },
+  {
+    "timestamp": "2026-05-12T15:00:48+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 830
+  },
+  {
+    "timestamp": "2026-05-12T15:00:51+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 904
+  },
+  {
+    "timestamp": "2026-05-12T15:00:54+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 1231
+  },
+  {
+    "timestamp": "2026-05-12T15:00:57+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 528
+  },
+  {
+    "timestamp": "2026-05-12T15:01:00+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1037
+  },
+  {
+    "timestamp": "2026-05-12T15:01:03+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 590
+  },
+  {
+    "timestamp": "2026-05-12T15:01:06+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 992
+  },
+  {
+    "timestamp": "2026-05-12T15:01:09+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 825
+  },
+  {
+    "timestamp": "2026-05-12T15:01:12+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 857
+  },
+  {
+    "timestamp": "2026-05-12T15:01:15+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 771
+  },
+  {
+    "timestamp": "2026-05-12T15:01:18+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 1115
+  },
+  {
+    "timestamp": "2026-05-12T15:01:21+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 735
+  },
+  {
+    "timestamp": "2026-05-12T15:01:24+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 705
+  },
+  {
+    "timestamp": "2026-05-12T15:01:27+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 566
+  },
+  {
+    "timestamp": "2026-05-12T15:01:30+00:00",
+    "client": "demo-burst",
+    "method": "POST",
+    "path": "/api/login",
+    "status": 401,
+    "duration_ms": 476
+  },
+  {
+    "timestamp": "2026-05-12T15:01:33+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/admin",
+    "status": 403,
+    "duration_ms": 1203
+  },
+  {
+    "timestamp": "2026-05-12T15:01:36+00:00",
+    "client": "demo-burst",
+    "method": "GET",
+    "path": "/api/orders",
+    "status": 503,
+    "duration_ms": 640
+  }
+]
