@@ -8,6 +8,7 @@ RUN --mount=type=secret,id=pip_ca,required=false \
     && useradd --system --gid sentinel --home-dir /data sentinel \
     && install -d -o sentinel -g sentinel /data
 COPY sentinel /app/sentinel
+RUN chmod -R a+rX /app/sentinel
 USER sentinel
 ENV PORT=3000 SENTINEL_DB=/data/sentinel.sqlite3
 VOLUME ["/data"]
